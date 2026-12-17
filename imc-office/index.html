@@ -1935,8 +1935,8 @@ function mergeRemoteSnapshot(data) {
   const initial = createInitialData();
 
   state.members = { ...initial.members };
-  state.messages = { ...initial.messages };
-  state.tasks = { ...initial.tasks };
+  state.messages = {};
+  state.tasks = {};
 
   if (data.members && typeof data.members === 'object') {
     Object.entries(data.members).forEach(([id, value]) => {
